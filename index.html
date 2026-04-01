@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Digital</title>
+    <link rel="stylesheet" href="./css/styles.css">
+
+</head>
+<body>
+    <div>
+        <div>
+        <img src="./img/logo.jpg" alt="Logo Tienda Digital">    
+        </div>
+        <div>
+        <div class="form">
+            <h2>Inicio sesion</h2>
+            <form id="formLogin">
+                <label for="userLogin">Usuario:</label>
+                <input type="text" id="userLogin">
+                <label for="passLogin">Contraseña:</label>
+                <input type="password" id="passLogin">
+                <button type="submit" id="btnLogin">Ingresar</button>
+            </form>
+            <p class="msgError" id="msgError"></p>
+            <div>
+                <p>No tienes cuenta?</p>
+                <a href="./pages/register.html"><button type="button">Registrarse</button></a>
+            </div>
+
+        </div>
+        </div>
+    </div>
+    <script src="../js/login.js"></script>
+</body>
+</html>

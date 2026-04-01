@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #fd9002;
+}
+body div img {
+    max-width: 200%;
+    height: auto;
+    margin-right: 20px;
+    min-width: 100px;
+}
+.form{
+    
+    margin-left: 300px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    color: #063F74;
+    justify-content: center;
+    text-align: center;
+    gap : 2rem;
+    text-wrap: nowrap;
+    
+}
+.form button{
+    background-color: #063F74;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    max-width: 100%;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.form p{
+    font-size: 20px;
+    align-items: center;
+}
+.form div {
+    align-items: center;
+}
+.form .msgError{
+    color: red;
+    font-size: 30px;
+    align-items: center;
+    
+
+}
+.form input{
+    display: flex;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    font-size: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+}
+
+
+
+.headerProducts{
+    background-color: #063F74;
+    display: flex;
+    align-items: center;
+    
+}
+.headerProducts img{
+    width: 70px;
+    height: auto;
+    margin-right: 80px;
+}
+.headerProducts h2{
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 1rem;
+}
+hr{
+    border: 6px solid black;
+    
+}
+.adminProducts{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+    "menu card card"
+    "menu card card"
+    "menu card card";
+    gap: 1rem;
+}
+.adminProducts .menu{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    grid-area: menu;
+    background-color: #063F74;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+}
+.adminProducts .menu form{
+    background-color: black;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 2rem;
+    border-radius: 3rem;
+}
+.adminProducts .card{
+    grid-area: card;
+    display: flex;
+    flex-direction: row;
+    background-color: #fd9002;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+
+}
+.adminProducts .card .product{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border-radius: 5px;
+    width: 250px;
+    align-items: center;
+    font-size: 25px;
+}
+.adminProducts .card .product h2{
+    font-size: 23px;
+}
+.adminProducts .card .product img{
+    width: 100%;
+    height: auto;
+    max-width: 20px;
+}
